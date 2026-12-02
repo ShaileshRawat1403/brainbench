@@ -1,7 +1,7 @@
 # Active Context
 
 ## Last Updated
-2026-12-01T14:52:45.712Z
+2026-12-02T20:36:15.871Z
 
 ## Current Focus
 We are running in the **Brain + Bench V2** control plane environment. The active system workflows are governed by automated triggers.
