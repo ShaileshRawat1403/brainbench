@@ -1,6 +1,6 @@
 last_decision_gap_scan:
-  sha: c117ba4a3f299e95dc155b93bd66992326081574
-  scanned_at: 2026-12-23T05:10:09.344Z
+  sha: bb61db910407a248a983a25c3a72cf44b7047100
+  scanned_at: 2026-12-24T05:16:27.289Z
   result: success
 open_gaps:
   - id: gap-2026-06-27-771e162-state-memory-model
