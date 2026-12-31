@@ -2,6 +2,6 @@
 
 Current report:
 
-- `control/daily/2026/12/2026-12-30.md`
+- `control/daily/2026/12/2026-12-31.md`
 
 Update this pointer when a new daily report becomes active.
